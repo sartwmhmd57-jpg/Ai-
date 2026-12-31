@@ -1,5 +1,5 @@
 {
-  "name": "خلف مشهد",
+  "name": "قناة خلف مشهد",
   "description": "استوديو ذكي لإنشاء فيديوهات بالصوت والمشاهد لقناة خلف مشهد باستخدام الذكاء الاصطناعي بدون مفتاح API، متوافق وسريع للهاتف وتابلت Lenovo Tab M8.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

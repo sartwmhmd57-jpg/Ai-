@@ -152,10 +152,11 @@ private fun KhalfMashhadApp(viewModel: StudioViewModel = viewModel()) {
                         header = {
                             Spacer(modifier = Modifier.size(6.dp))
                             Text(
-                                text = "خلف\nمشهد",
-                                style = MaterialTheme.typography.labelLarge,
+                                text = "قناة\nخلف مشهد",
+                                style = MaterialTheme.typography.labelMedium,
                                 fontWeight = FontWeight.ExtraBold,
-                                color = CinemaGold
+                                color = CinemaGold,
+                                textAlign = androidx.compose.ui.text.style.TextAlign.Center
                             )
                         }
                     ) {

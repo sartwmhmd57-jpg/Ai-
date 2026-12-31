@@ -242,7 +242,7 @@ fun KenBurnsScenePreview(
                     .padding(10.dp)
             ) {
                 Text(
-                    text = "خلف مشهد",
+                    text = "قناة خلف مشهد",
                     style = MaterialTheme.typography.labelSmall,
                     color = CinemaGold,
                     fontWeight = FontWeight.Bold,
