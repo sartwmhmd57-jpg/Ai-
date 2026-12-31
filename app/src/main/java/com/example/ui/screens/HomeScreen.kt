@@ -141,13 +141,13 @@ fun HomeScreen(
                         }
                         Column {
                             Text(
-                                text = "قناة خلف مشهد",
+                                text = "استوديو خلف مشهد",
                                 style = MaterialTheme.typography.headlineLarge,
                                 color = Color.White
                             )
                             Spacer(modifier = Modifier.height(4.dp))
                             Text(
-                                text = "استوديو الفيديو الذكي • ابحث عن الفكرة، اكتب المشاهد، ولّد الصور وأضف الصوت في فيديو MP4 جاهز للنشر.",
+                                text = "ابحث عن الفكرة، اكتب المشاهد، ولّد الصور وأضف التعليق الصوتي في فيديو MP4 جاهز للنشر.",
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = Color(0xFFE1E5F0),
                                 maxLines = 2

@@ -491,9 +491,9 @@ class VideoExporter(
         // Cinematic dark gradient vignette
         canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), vignettePaint)
 
-        // Subtle channel watermark badge ("قناة خلف مشهد")
+        // Subtle channel watermark badge ("خلف مشهد")
         if (showWatermark) {
-            val badgeText = "قناة خلف مشهد"
+            val badgeText = "خلف مشهد"
             val textW = badgeTextPaint.measureText(badgeText)
             val padH = width * 0.032f
             val padV = height * 0.014f
