@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">خلف مشهد</string>
+    <string name="channel_tagline">استوديو الفيديو الذكي لقناة خلف مشهد</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_studio">الاستوديو</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="badge_no_key">يعمل بدون مفتاح API</string>
+    <string name="badge_m8_ready">سريع وخفيف للتابلت والهاتف</string>
+    <string name="action_create_video">إنشاء فيديو جديد</string>
+    <string name="action_generate_script">بحث وكتابة المشاهد بالذكاء الاصطناعي</string>
+    <string name="action_export_mp4">تصدير فيديو MP4 بالصوت</string>
+    <string name="action_share_video">مشاركة الفيديو</string>
+    <string name="action_pick_photo">صورة من الجهاز</string>
+    <string name="action_generate_image">توليد صورة AI</string>
+    <string name="action_preview_voice">استماع للصوت</string>
+    <string name="action_stop_voice">إيقاف الصوت</string>
+    <string name="action_add_scene">إضافة مشهد</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_play_preview">معاينة الفيديو</string>
+    <string name="action_pause_preview">إيقاف مؤقت</string>
+    <string name="empty_library_title">مكتبتك جاهزة لأول إنتاج</string>
+    <string name="empty_library_subtitle">أنشئ فكرة جديدة بالذكاء الاصطناعي أو حوّل صورك إلى فيديو احترافي مع تعليق صوتي</string>
+</resources>
